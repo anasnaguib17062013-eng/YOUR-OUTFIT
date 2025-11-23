@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outfit Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Outfit Generator</h1>
+
+    <div class="form">
+      <label>لون الشعر:</label>
+      <input id="hair" type="text">
+
+      <label>لون البشرة:</label>
+      <input id="skin" type="text">
+
+      <label>الهدوم اللي عندك:</label>
+      <textarea id="clothes"></textarea>
+
+      <label>السن:</label>
+      <input id="age" type="number">
+
+      <label>المناسبة:</label>
+      <select id="event">
+        <option>خروجة</option>
+        <option>مدرسة</option>
+        <option>Gym</option>
+        <option>ديت</option>
+        <option>فرح / بوفيه</option>
+        <option>تصوير / فوتوشوت</option>
+      </select>
+
+      <button onclick="generate()">اعمل Outfit</button>
+    </div>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
